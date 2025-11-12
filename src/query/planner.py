@@ -23,6 +23,7 @@ class QueryPlan:
     book_filters: List[str]
     matched_concepts: List[str]
     seed_terms: List[str] = field(default_factory=list)
+    canonical_fr_terms: List[str] = field(default_factory=list)
     trace: Dict[str, object] = field(default_factory=dict)
 
 
@@ -44,7 +45,6 @@ class QueryPlanner:
         previous_queries: Optional[Sequence[str]] = None,
         extra_seed_terms: Optional[Sequence[str]] = None,
     ) -> QueryPlan:
-        matches = self.lexicon.match_terms(query)
         use_lexicon = os.getenv("QUERY_PLANNER_USE_LEXICON", "0").lower() in ("1", "true")
         matches = self.lexicon.match_terms(query) if use_lexicon else []
         if self._logger:
@@ -54,7 +54,8 @@ class QueryPlanner:
                 self._logger.info("QueryPlanner using provider=%s model=%s use_lexicon=%s", provider, model, use_lexicon)
             except Exception:
                 pass
-        lexicon_terms = [entry.canonical for entry in matches] if use_lexicon else []
+        lexicon_terms = self.lexicon.canonical_terms(matches, language="en") if use_lexicon else []
+        lexicon_terms_fr = self.lexicon.canonical_terms(matches, language="fr") if use_lexicon else []
         seed_terms = dedupe(
             list(lexicon_terms)
             + keyword_split(query)
@@ -70,6 +71,7 @@ class QueryPlanner:
 
         trace = {
             "lexicon_matches": [entry.canonical for entry in matches],
+            "lexicon_matches_fr": lexicon_terms_fr,
             "seed_terms": seed_terms,
             "expanded_terms": expanded_terms,
         }
@@ -79,6 +81,7 @@ class QueryPlanner:
             book_filters=book_filters,
             matched_concepts=[entry.canonical for entry in matches] if use_lexicon else [],
             seed_terms=seed_terms,
+            canonical_fr_terms=lexicon_terms_fr,
             trace=trace,
         )
 
