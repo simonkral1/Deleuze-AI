@@ -1,0 +1,58 @@
+[
+  {
+    "snapshot": "temp_snapshot.jsonl",
+    "path": "data/processed/temp_snapshot.jsonl",
+    "chunks": 5,
+    "embedded_at": "2025-11-10T11:27:56.534741Z",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "digest": "161f14b771a9e0611a8888e75308c392403c9880"
+  },
+  {
+    "snapshot": "temp_snapshot.jsonl",
+    "path": "data/processed/temp_snapshot.jsonl",
+    "chunks": 20,
+    "embedded_at": "2025-11-10T15:21:50.792857Z",
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "digest": "161f14b771a9e0611a8888e75308c392403c9880"
+  },
+  {
+    "snapshot": "temp_snapshot.jsonl",
+    "path": "data/processed/temp_snapshot.jsonl",
+    "chunks": 20,
+    "embedded_at": "2025-11-10T15:41:33.272423Z",
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "digest": "161f14b771a9e0611a8888e75308c392403c9880"
+  },
+  {
+    "snapshot": "temp_snapshot.jsonl",
+    "path": "data/processed/temp_snapshot.jsonl",
+    "chunks": 20,
+    "embedded_at": "2025-11-10T16:19:01.257992Z",
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "digest": "161f14b771a9e0611a8888e75308c392403c9880"
+  },
+  {
+    "snapshot": "deleuze_full.jsonl",
+    "path": "/Users/simon/Repositories/Deleuze_AI/data/processed/deleuze_full.jsonl",
+    "chunks": 2777,
+    "embedded_at": "2025-11-10T21:02:31.077726Z",
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "digest": "987ff5f0a143dcc9290742fe5f4b21d48233d55c"
+  },
+  {
+    "snapshot": "deleuze_full.jsonl",
+    "path": "data/processed/deleuze_full.jsonl",
+    "chunks": 2777,
+    "embedded_at": "2025-11-11T10:50:24.047357Z",
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "digest": "987ff5f0a143dcc9290742fe5f4b21d48233d55c"
+  },
+  {
+    "snapshot": "deleuze_full.jsonl",
+    "path": "data/processed/deleuze_full.jsonl",
+    "chunks": 2777,
+    "embedded_at": "2025-11-11T11:06:19.374654Z",
+    "embedding_model": "BAAI/bge-large-en-v1.5",
+    "digest": "987ff5f0a143dcc9290742fe5f4b21d48233d55c"
+  }
+]

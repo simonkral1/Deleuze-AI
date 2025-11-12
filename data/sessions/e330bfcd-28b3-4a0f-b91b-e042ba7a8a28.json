@@ -1,0 +1,23 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Test planning terms for Deleuze on BwO and deterritorialization",
+      "time": 1762887135
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "terms",
+      "Test",
+      "body without organs",
+      "Deleuze",
+      "deterritorialization",
+      "planning"
+    ],
+    "chunk_keys": [],
+    "target_books": [],
+    "pinned": []
+  }
+}

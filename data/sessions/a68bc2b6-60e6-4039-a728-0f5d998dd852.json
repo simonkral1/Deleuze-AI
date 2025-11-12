@@ -1,0 +1,16 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "what is the dark precursor? and how is it related to difference in itself?",
+      "time": 1762863942
+    }
+  ],
+  "retrieval_state": {
+    "queries": [],
+    "chunk_keys": [],
+    "target_books": [],
+    "pinned": []
+  }
+}

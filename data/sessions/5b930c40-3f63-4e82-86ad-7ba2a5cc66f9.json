@@ -1,0 +1,60 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What does Deleuze mean by the Body without Organs?",
+      "time": 1762869016
+    },
+    {
+      "role": "assistant",
+      "content": "<answer>\nThe Body without Organs (BwO) is a central concept in Deleuze and Guattari's work that designates not a literal body lacking organs, but rather a field of intensities and potentials that resists the organization imposed by the organism. As they explain, \"the body is never an organism/organisms are the enemies of the body\" [AO, p. 28], indicating that the BwO opposes the stratified, organized form of the biological organism. The BwO is fundamentally experimental and practical: \"At any rate, you make one, you can't desire without making one. And it awaits you; it is an inevitable exercise or experimentation\" [ATP, pp. 162-163]. It exists in a complex relationship with what Deleuze and Guattari call desiring-machines—the productive connections and flows of desire—where \"every coupling of machines, every production of a machine, every sound of a machine running, becomes unbearable to the body without organs\" [AO, p. 28]. The BwO functions as both a limit and a practice, operating as a plane where intensities circulate without being organized into fixed structures or meanings. Rather than being simply opposed to organs, it \"merely ensures its own opposition, and their opposition, with regard to the organism\" [AO, p. 345], serving as a site of resistance to organization while simultaneously being the field upon which experimental connections and intensities can emerge.\n</answer>",
+      "time": 1762869044,
+      "citations": [
+        {
+          "reference": "[ATP, p. 9]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "reference": "[AO, p. 28]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 28,
+          "page_end": 28
+        },
+        {
+          "reference": "[ATP, p. 216]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 216,
+          "page_end": 216
+        },
+        {
+          "reference": "[ATP, pp. 162-163]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 162,
+          "page_end": 163
+        }
+      ],
+      "thinking": "The user asks about the Body without Organs (BwO), a central concept in Deleuze and Guattari's work. I need to synthesize the retrieved passages to explain what this concept means.\n\nFrom the retrieved texts, I can identify several key aspects:\n\n1. The BwO is something you make/create, not something pre-given (ATP 162-163)\n2. It has a complex relationship with desiring-machines - there's a conflict where the BwO experiences machines as unbearable (AO 28)\n3. It's related to experimentation and limits (ATP 162-163)\n4. It functions in relation to flows and intensities (ATP 162-163, AO 345)\n5. It can function as both repelling and attracting organs-objects (AO 345)\n\nThe concept appears to be about a state or plane that resists organization and organism-formation. From AO 28, we see the quote \"the body is never an organism/organisms are the enemies of the body\" which suggests the BwO is opposed to organized, stratified forms.\n\nThe BwO seems to be a field of intensities and potentials rather than a structured organism. It's something one experiments with or creates through practice, but it's also described as a limit that one approaches but never fully reaches.\n\nI should explain this as a concept that opposes the organized, stratified body (the organism) and instead represents a field of intensities and potentials. It's both a practice and a limit, something one makes but also something that pre-exists in certain ways."
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "Organs?",
+      "without",
+      "does",
+      "Body",
+      "mean",
+      "What",
+      "body without organs",
+      "Deleuze"
+    ],
+    "chunk_keys": [],
+    "target_books": [
+      "Anti-Oedipus",
+      "A Thousand Plateaus"
+    ],
+    "pinned": []
+  }
+}

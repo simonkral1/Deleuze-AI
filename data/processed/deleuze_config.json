@@ -1,0 +1,8 @@
+{
+  "deleuze_books": {
+    "file_name": "deleuze_books.json",
+    "columns": {
+      "prompt": "text"
+    }
+  }
+} 

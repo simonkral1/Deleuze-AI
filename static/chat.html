@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Deleuze RAG Chat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #111924;
+      color: #f1f5f9;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 1.5rem 2rem;
+      background: #0b1320;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.7rem;
+    }
+
+    header p {
+      margin: 0.4rem 0 0;
+      color: rgba(241, 245, 249, 0.7);
+      max-width: 60ch;
+      font-size: 0.95rem;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+      padding: 1.5rem 2rem 7rem;
+      overflow-y: auto;
+    }
+
+    .message {
+      max-width: 72ch;
+      padding: 1rem 1.2rem;
+      border-radius: 12px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+    }
+
+    .message.user {
+      align-self: flex-end;
+      background: rgba(96, 165, 250, 0.18);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+    }
+
+    .message.bot {
+      align-self: flex-start;
+      background: rgba(15, 118, 110, 0.16);
+      border: 1px solid rgba(45, 212, 191, 0.25);
+    }
+
+    .citations {
+      margin-top: 0.6rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: rgba(148, 210, 184, 0.86);
+    }
+
+    .citation-pill {
+      background: rgba(15, 118, 110, 0.25);
+      border: 1px solid rgba(45, 212, 191, 0.3);
+      border-radius: 999px;
+      padding: 0.25rem 0.8rem;
+    }
+
+    form {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 1rem 2rem 1.5rem;
+      background: linear-gradient(180deg, rgba(11, 19, 32, 0.4) 0%, rgba(11, 19, 32, 0.95) 100%);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      gap: 1rem;
+      align-items: flex-end;
+    }
+
+    textarea {
+      flex: 1;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: rgba(15, 23, 42, 0.7);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+      color: inherit;
+      font-size: 1rem;
+      resize: vertical;
+      min-height: 3.5rem;
+      max-height: 12rem;
+    }
+
+    button {
+      border: none;
+      background: #19b28e;
+      color: #0f172a;
+      font-weight: 600;
+      padding: 0.9rem 1.4rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: wait;
+      transform: none;
+      box-shadow: none;
+    }
+
+    button:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(45, 212, 191, 0.3);
+    }
+
+    .status {
+      font-size: 0.85rem;
+      color: rgba(241, 245, 249, 0.65);
+      margin-top: 0.35rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Deleuze Corpus Explorer</h1>
+    <p>Ask questions about Deleuze and Guattari &mdash; responses cite passages from the indexed books.</p>
+  </header>
+  <main id="conversation"></main>
+  <form id="chat-form">
+    <textarea id="prompt" placeholder="Ask about concepts, passages, or connections..." required></textarea>
+    <div>
+      <button id="send" type="submit">Ask</button>
+      <div id="status" class="status"></div>
+      <div id="live-terms" class="status"></div>
+    </div>
+  </form>
+
+  <script>
+    const form = document.getElementById('chat-form');
+    const promptInput = document.getElementById('prompt');
+    const conversation = document.getElementById('conversation');
+    const status = document.getElementById('status');
+    const liveTerms = document.getElementById('live-terms');
+    const sendBtn = document.getElementById('send');
+
+    let conversationId = localStorage.getItem('deleuze_conversation_id') || null;
+
+    const displayTerms = (arr) => {
+      if (!Array.isArray(arr)) return [];
+      const stop = new Set(["what","why","how","when","where","which","should","would","could","learning","life","thinking","precursor","distinguish","metaphysics","without","deep","language"]);
+      const out = [];
+      const seen = new Set();
+      for (const t of arr) {
+        const s = String(t || '').trim();
+        if (!s) continue;
+        const low = s.toLowerCase().replace(/[;:.,!?]+$/g,'');
+        if (stop.has(low)) continue;
+        if (low.length < 3) continue;
+        if (seen.has(low)) continue;
+        seen.add(low);
+        out.push(s);
+      }
+      return out;
+    };
+
+    const appendMessage = (role, text, citations = [], thinking = '', quotes = [], terms = [], concepts = [], passages = []) => {
+      const wrapper = document.createElement('div');
+      wrapper.className = `message ${role}`;
+
+      const content = document.createElement('div');
+      content.textContent = text;
+      wrapper.appendChild(content);
+
+      if (role === 'bot' && (thinking || (Array.isArray(quotes) && quotes.length) || (Array.isArray(terms) && terms.length))) {
+        const details = document.createElement('details');
+        details.style.marginTop = '0.6rem';
+        const summary = document.createElement('summary');
+        summary.textContent = 'Show thinking, quotes & passages';
+        summary.style.cursor = 'pointer';
+        details.appendChild(summary);
+        if (thinking) {
+          const pre = document.createElement('div');
+          pre.style.marginTop = '0.4rem';
+          pre.style.fontSize = '0.9rem';
+          pre.style.opacity = '0.85';
+          pre.style.whiteSpace = 'pre-wrap';
+          pre.textContent = thinking;
+          details.appendChild(pre);
+        }
+        if (Array.isArray(quotes) && quotes.length) {
+          const qh = document.createElement('div');
+          qh.style.marginTop = '0.6rem';
+          qh.style.borderTop = '1px solid rgba(255,255,255,0.1)';
+          qh.style.paddingTop = '0.6rem';
+          const title = document.createElement('div');
+          title.textContent = 'Quotes used';
+          title.style.fontWeight = '600';
+          title.style.marginBottom = '0.4rem';
+          title.style.opacity = '0.9';
+          const list = document.createElement('ul');
+          list.style.margin = '0.2rem 0 0';
+          list.style.paddingLeft = '1.1rem';
+          list.style.opacity = '0.9';
+          quotes.slice(0, 20).forEach(q => {
+            const li = document.createElement('li');
+            const ref = q.reference || '';
+            const qt = (q.quote || '').trim();
+            li.textContent = ref && qt ? `${ref}: "${qt}"` : (ref || qt);
+            list.appendChild(li);
+          });
+          qh.appendChild(title);
+          qh.appendChild(list);
+          details.appendChild(qh);
+        }
+        if (Array.isArray(terms) && terms.length) {
+          const th = document.createElement('div');
+          th.style.marginTop = '0.6rem';
+          th.style.borderTop = '1px solid rgba(255,255,255,0.1)';
+          th.style.paddingTop = '0.6rem';
+          const ttitle = document.createElement('div');
+          ttitle.textContent = 'Search terms used';
+          ttitle.style.fontWeight = '600';
+          ttitle.style.marginBottom = '0.4rem';
+          ttitle.style.opacity = '0.9';
+          const tlist = document.createElement('ul');
+          tlist.style.margin = '0.2rem 0 0';
+          tlist.style.paddingLeft = '1.1rem';
+          tlist.style.opacity = '0.9';
+          displayTerms(terms).slice(0, 12).forEach(t => {
+            const li = document.createElement('li');
+            li.textContent = t;
+            tlist.appendChild(li);
+          });
+          th.appendChild(ttitle);
+          th.appendChild(tlist);
+          details.appendChild(th);
+        }
+        // Concepts matched
+        if (Array.isArray(concepts) && concepts.length) {
+          const ch = document.createElement('div');
+          ch.style.marginTop = '0.6rem';
+          ch.style.borderTop = '1px solid rgba(255,255,255,0.1)';
+          ch.style.paddingTop = '0.6rem';
+          const ctitle = document.createElement('div');
+          ctitle.textContent = 'Concepts matched';
+          ctitle.style.fontWeight = '600';
+          ctitle.style.marginBottom = '0.4rem';
+          ctitle.style.opacity = '0.9';
+          const clist = document.createElement('ul');
+          clist.style.margin = '0.2rem 0 0';
+          clist.style.paddingLeft = '1.1rem';
+          clist.style.opacity = '0.9';
+          concepts.slice(0, 12).forEach(c => {
+            const li = document.createElement('li');
+            li.textContent = `${c.name || c}: ${c.summary || ''}`.trim();
+            clist.appendChild(li);
+          });
+          ch.appendChild(ctitle);
+          ch.appendChild(clist);
+          details.appendChild(ch);
+        }
+        // Passages used
+        if (Array.isArray(passages) && passages.length) {
+          const ph = document.createElement('div');
+          ph.style.marginTop = '0.6rem';
+          ph.style.borderTop = '1px solid rgba(255,255,255,0.1)';
+          ph.style.paddingTop = '0.6rem';
+          const ptitle = document.createElement('div');
+          ptitle.textContent = 'Passages used';
+          ptitle.style.fontWeight = '600';
+          ptitle.style.marginBottom = '0.4rem';
+          ptitle.style.opacity = '0.9';
+          const plist = document.createElement('ul');
+          plist.style.margin = '0.2rem 0 0';
+          plist.style.paddingLeft = '1.1rem';
+          plist.style.opacity = '0.9';
+          passages.slice(0, 12).forEach(p => {
+            const li = document.createElement('li');
+            const ref = p.reference || '';
+            const txt = (p.text || '').trim().slice(0, 220).replace(/\\s+/g, ' ');
+            li.textContent = ref && txt ? `${ref}: ${txt}…` : (ref || txt);
+            plist.appendChild(li);
+          });
+          ph.appendChild(ptitle);
+          ph.appendChild(plist);
+          details.appendChild(ph);
+        }
+        wrapper.appendChild(details);
+      }
+
+      if (citations.length && role === 'bot') {
+        const citeRow = document.createElement('div');
+        citeRow.className = 'citations';
+        citations.forEach((cite) => {
+          const pill = document.createElement('span');
+          pill.className = 'citation-pill';
+          pill.textContent = cite.reference || '';
+          citeRow.appendChild(pill);
+        });
+        wrapper.appendChild(citeRow);
+      }
+
+      conversation.appendChild(wrapper);
+      conversation.scrollTo({ top: conversation.scrollHeight, behavior: 'smooth' });
+    };
+
+    const setLoading = (isLoading) => {
+      sendBtn.disabled = isLoading;
+      status.textContent = isLoading ? 'Thinking with Deleuze…' : '';
+    };
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const question = promptInput.value.trim();
+      if (!question) return;
+
+      appendMessage('user', question);
+      promptInput.value = '';
+      setLoading(true);
+
+      try {
+        // 1) Plan first to show live search terms
+        liveTerms.textContent = '';
+        try {
+          const planRes = await fetch('/plan/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              text: question,
+              conversation_id: conversationId,
+              books: null
+            })
+          });
+          if (planRes.ok) {
+            const planData = await planRes.json();
+            conversationId = planData.conversation_id || conversationId;
+            localStorage.setItem('deleuze_conversation_id', conversationId);
+            if (Array.isArray(planData.search_terms) && planData.search_terms.length) {
+              liveTerms.textContent = 'Searching with terms: ' + displayTerms(planData.search_terms.slice(0, 20)).join(', ');
+            } else {
+              liveTerms.textContent = 'Planning…';
+            }
+          } else {
+            liveTerms.textContent = 'Planning failed; proceeding…';
+          }
+        } catch (e) {
+          liveTerms.textContent = 'Planning error; proceeding…';
+        }
+
+        // 2) Ask for full answer
+        const response = await fetch('/ask/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            text: question,
+            conversation_id: conversationId,
+            chunks: 20
+          })
+        });
+
+        if (!response.ok) {
+          throw new Error(`Request failed: ${response.status}`);
+        }
+
+        const data = await response.json();
+        conversationId = data.conversation_id;
+        localStorage.setItem('deleuze_conversation_id', conversationId);
+
+        const answerText = (data.answer || '').replace(/<\/?answer>/g, '').trim();
+        const thinking = (data.thinking || '').trim();
+        const quotes = Array.isArray(data.quotes) ? data.quotes : [];
+        const terms = Array.isArray(data.search_terms) ? data.search_terms : [];
+        const concepts = Array.isArray(data.concepts) ? data.concepts : [];
+        const passages = Array.isArray(data.passages) ? data.passages : [];
+        appendMessage('bot', answerText, data.citations || [], thinking, quotes, terms, concepts, passages);
+        // Replace live terms with final used terms (display-only cleaned)
+        const shown = displayTerms(terms);
+        if (shown.length) {
+          liveTerms.textContent = 'Terms used: ' + shown.join(', ');
+        } else {
+          liveTerms.textContent = '';
+        }
+      } catch (error) {
+        console.error(error);
+        appendMessage('bot', '⚠️ Unable to fetch an answer. Check the server logs and try again.');
+      } finally {
+        setLoading(false);
+        promptInput.focus();
+      }
+    });
+  </script>
+</body>
+</html>
+

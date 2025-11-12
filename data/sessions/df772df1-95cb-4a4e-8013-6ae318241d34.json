@@ -1,0 +1,16 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hey",
+      "time": 1762864507
+    }
+  ],
+  "retrieval_state": {
+    "queries": [],
+    "chunk_keys": [],
+    "target_books": [],
+    "pinned": []
+  }
+}

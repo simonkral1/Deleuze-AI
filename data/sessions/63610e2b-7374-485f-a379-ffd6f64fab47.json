@@ -1,0 +1,155 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Summarise Deleuze's concept of the BwO with citations.",
+      "time": 1762871401
+    },
+    {
+      "role": "assistant",
+      "content": "<answer>\nThe Body without Organs (BwO) is a central concept in Deleuze and Guattari's work, representing a plane of consistency stripped of stratified organization that serves as an intensive surface for flows and becomings. Rather than a literal body, the BwO is an experimental practice of dismantling the organism's hierarchical organization: \"At any rate, you make one, you can't desire without making one. And it awaits you; it is an inevitable exercise or experimentation\" [ATP, pp. 162-163]. The BwO functions as a field of intensities and thresholds, described as \"a BwO intensity map, where the roadblocks designate thresholds and the gas, waves or flows\" [ATP, p. 177]. Crucially, Deleuze and Guattari characterize it through the image of the egg: \"The BwO is the egg. But the egg is not regressive; on the contrary, it is perfectly contemporary\" [ATP, p. 177], emphasizing its potential for differentiation rather than return to an undifferentiated state. The BwO operates through a complex relationship with organs, where \"in repulsion as in attraction, the body without organs is not in opposition to these organs-objects; it merely ensures its own opposition, and their opposition\" [AO, p. 345], suggesting a productive tension between organization and disorganization that generates new possibilities for desire and becoming.\n</answer>",
+      "time": 1762871432,
+      "citations": [
+        {
+          "reference": "[WiP, p. 26]",
+          "book_title": "What Is Philosophy?",
+          "page_start": 26,
+          "page_end": 26
+        },
+        {
+          "reference": "[WiP, p. 3]",
+          "book_title": "What Is Philosophy?",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "reference": "[WiP, pp. 20-23]",
+          "book_title": "What Is Philosophy?",
+          "page_start": 20,
+          "page_end": 23
+        },
+        {
+          "reference": "[ATP, p. 8]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "reference": "[WiP, p. 157]",
+          "book_title": "What Is Philosophy?",
+          "page_start": 157,
+          "page_end": 157
+        },
+        {
+          "reference": "[WiP, p. 97]",
+          "book_title": "What Is Philosophy?",
+          "page_start": 97,
+          "page_end": 97
+        },
+        {
+          "reference": "[ATP, p. 621]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 621,
+          "page_end": 621
+        },
+        {
+          "reference": "[ATP, pp. 162-163]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 162,
+          "page_end": 163
+        },
+        {
+          "reference": "[WiP, p. 151]",
+          "book_title": "What Is Philosophy?",
+          "page_start": 151,
+          "page_end": 151
+        },
+        {
+          "reference": "[ATP, p. 3]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "reference": "[ATP, p. 177]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 177,
+          "page_end": 177
+        },
+        {
+          "reference": "[AO, p. 328]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 328,
+          "page_end": 328
+        },
+        {
+          "reference": "[WiP, p. 29]",
+          "book_title": "What Is Philosophy?",
+          "page_start": 29,
+          "page_end": 29
+        },
+        {
+          "reference": "[AO, p. 27]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 27,
+          "page_end": 27
+        },
+        {
+          "reference": "[ATP, pp. 529-531]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 529,
+          "page_end": 531
+        },
+        {
+          "reference": "[ATP, p. 17]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 17,
+          "page_end": 17
+        },
+        {
+          "reference": "[AO, p. 346]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 346,
+          "page_end": 346
+        },
+        {
+          "reference": "[ATP, p. 164]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 164,
+          "page_end": 164
+        },
+        {
+          "reference": "[AO, p. 345]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 345,
+          "page_end": 345
+        },
+        {
+          "reference": "[AO, p. 28]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 28,
+          "page_end": 28
+        }
+      ],
+      "thinking": "The user asks for a summary of Deleuze's concept of the Body without Organs (BwO) with citations. I need to synthesize the retrieved passages about the BwO from both ATP and AO.\n\nKey passages about the BwO:\n1. From ATP, p. 162-163: The BwO is something \"you make\" and \"you can't desire without making one.\" It's described as \"an inevitable exercise or experimentation.\"\n2. From ATP, p. 177: \"The BwO is the egg\" - described as \"not regressive\" but \"perfectly contemporary.\"\n3. From AO, p. 345: The BwO functions in relation to organs-objects through repulsion and attraction, ensuring opposition.\n4. From ATP, p. 177: A \"BwO intensity map, where the roadblocks designate thresholds and the gas, waves or flows.\"\n\nThe concept glossary defines it as: \"Plane of consistency stripped of stratified organization; an intensive surface for flows.\"\n\nI should explain:\n- What the BwO is (a plane/surface of intensities)\n- How it relates to desire and experimentation\n- Its relationship to organs and organization\n- Its function as an egg/map of intensities\n\nGood quotes to use:\n1. \"At any rate, you make one, you can't desire without making one\" [ATP, pp. 162-163]\n2. \"The BwO is the egg. But the egg is not regressive; on the contrary, it is perfectly contemporary\" [ATP, p. 177]\n3. The intensity map description from ATP, p. 177\n4. The relationship to organs from AO, p. 345"
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "with",
+      "citations.",
+      "Deleuze's",
+      "body without organs",
+      "Summarise",
+      "concept"
+    ],
+    "chunk_keys": [],
+    "target_books": [
+      "Anti-Oedipus",
+      "What Is Philosophy?",
+      "A Thousand Plateaus"
+    ],
+    "pinned": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "what is the dark precursor?",
+      "time": 1762864099
+    }
+  ],
+  "retrieval_state": {
+    "queries": [],
+    "chunk_keys": [],
+    "target_books": [],
+    "pinned": []
+  }
+}

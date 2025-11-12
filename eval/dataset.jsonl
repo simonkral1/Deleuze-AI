@@ -1,0 +1,3 @@
+{"id": "eval-bwo", "query": "Explain Deleuze and Guattari's concept of the body without organs.", "expected_book_ids": ["anti_oedipus_1972", "thousand_plateaus_1980"], "top_k": 10}
+{"id": "eval-difference", "query": "How does Deleuze understand difference in itself?", "expected_book_ids": ["difference_repetition_1968"], "top_k": 10}
+

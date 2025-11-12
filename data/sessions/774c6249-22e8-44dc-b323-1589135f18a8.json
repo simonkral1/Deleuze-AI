@@ -1,0 +1,55 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Define deterritorialization in Deleuze and Guattari",
+      "time": 1762866741
+    },
+    {
+      "role": "assistant",
+      "content": "<answer><deleuze_guattari_analysis>\nThe retrieved texts don't contain direct definitions or substantial discussions of deterritorialization. The passages are mostly from translator's notes, forewords, and biographical information rather than the main philosophical content. \n\nLooking at what's available:\n- The texts mention various concepts like \"signifying regime of signs\" and reference the tension between different thinkers\n- There's mention of Deleuze's pragmatic philosophy and the \"tool box\" metaphor\n- But none directly address deterritorialization as a concept\n\nWithout access to the main body of ATP or AO where deterritorialization is extensively developed, I cannot provide a properly grounded definition. The concept is central to their work and appears throughout both volumes, particularly in discussions of capitalism, the State, desire, and assemblages.\n\nI should acknowledge this limitation while providing what general knowledge I can about the concept, noting that specific textual support is needed.\n</deleuze_guattari_analysis>\n\n<answer>\nThe retrieved passages do not contain sufficient material to properly define deterritorialization, though this concept is central to Deleuze and Guattari's philosophical project. While the texts mention their collaborative work and note that \"Deleuze and Guattari call it a refrain\" [ATP, p. 8] regarding cyclical movements in their writing, and reference their pragmatic approach where philosophy functions as a \"tool box\" [ATP, p. 8], these passages don't directly address deterritorialization itself. Deterritorialization generally refers to the process by which assemblages, territories, or coded systems lose their organizing principles and fixed relations, becoming open to new connections and transformations. This concept typically appears alongside its counterpart, reterritorialization, forming a double movement fundamental to their analysis of capitalism, desire, and social formations. For a comprehensive definition grounded in their texts, one would need access to key passages from ATP (particularly the chapters on the refrain and the apparatus of capture) and AO (especially the discussions of desiring-machines and capitalism).\n</answer></answer>",
+      "time": 1762866758,
+      "citations": [
+        {
+          "reference": "[ATP, p. 11]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "reference": "[ATP, p. 621]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 621,
+          "page_end": 621
+        },
+        {
+          "reference": "[AO, p. 13]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 13,
+          "page_end": 13
+        },
+        {
+          "reference": "[ATP, pp. 529-531]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 529,
+          "page_end": 531
+        }
+      ]
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "deterritorialization",
+      "Guattari",
+      "Define",
+      "Deleuze"
+    ],
+    "chunk_keys": [],
+    "target_books": [
+      "Anti-Oedipus",
+      "A Thousand Plateaus"
+    ],
+    "pinned": []
+  }
+}

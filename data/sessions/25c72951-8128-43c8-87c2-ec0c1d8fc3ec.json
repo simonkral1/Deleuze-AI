@@ -1,0 +1,58 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "How does Deleuze describe the body without organs?",
+      "time": 1762865208
+    },
+    {
+      "role": "assistant",
+      "content": "<answer>How are they attached to the body without organs? [AO, p. 128] Worse still: how can psychiatric practice have made him this sort of rag, how can it have reduced him to this state of a body without organs that has become a dead thing—this schizo who sought to remain at that unbearable point where the mind touches matter and lives its every intensity, consumes it? [AO, p. 39]</answer>",
+      "time": 1762865210,
+      "citations": [
+        {
+          "reference": "[AO, p. 128]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 128,
+          "page_end": 128
+        },
+        {
+          "reference": "[AO, p. 39]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 39,
+          "page_end": 39
+        },
+        {
+          "reference": "[AO, p. 345]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 345,
+          "page_end": 345
+        },
+        {
+          "reference": "[AO, p. 28]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 28,
+          "page_end": 28
+        }
+      ]
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "Deleuze",
+      "describe",
+      "body",
+      "does",
+      "without",
+      "organs?",
+      "body without organs"
+    ],
+    "chunk_keys": [],
+    "target_books": [
+      "Anti-Oedipus",
+      "A Thousand Plateaus"
+    ],
+    "pinned": []
+  }
+}

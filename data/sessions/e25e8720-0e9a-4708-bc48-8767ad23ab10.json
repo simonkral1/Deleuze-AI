@@ -1,0 +1,55 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Define deterritorialization in Deleuze and Guattari",
+      "time": 1762866699
+    },
+    {
+      "role": "assistant",
+      "content": "<answer><deleuze_guattari_analysis>\nThe retrieved texts don't contain direct definitions or substantive discussions of deterritorialization. The passages are mostly from translator's notes, forewords, and biographical information rather than the main theoretical content where deterritorialization would be explained.\n\nThe retrieved passages mention:\n1. Translation notes about signifiance/interpretance (not directly related to deterritorialization)\n2. Biographical information about Deleuze and Guattari\n3. References to their collaborative works\n4. Discussion of their philosophical approach and tensions between different thinkers\n\nNone of these passages provide the conceptual material needed to properly define deterritorialization, which is one of the central concepts in Deleuze and Guattari's work. The concept typically appears in discussions of capitalism, desire, coding/decoding, the socius, and assemblages - none of which are present in these retrieved texts.\n\nI should acknowledge this limitation while providing what general context I can about where this concept would typically be found in their work.\n</deleuze_guattari_analysis>\n\n<answer>\nThe retrieved passages do not contain sufficient material to provide a proper definition of deterritorialization, one of Deleuze and Guattari's central concepts. The available texts consist primarily of translator's notes and biographical information, such as the note that \"Together, Deleuze and Guattari coauthored Anti-Oedipus and Kafka: Toward a Minor Literature\" [ATP, p. 621], rather than theoretical content. While the passages reference the tension in their work between \"philosophy and politics between thought and revolution\" [AO, p. 13], they lack the substantive discussions of deterritorialization that would typically appear alongside concepts like coding/decoding, the Body without Organs, and capitalist flows. A comprehensive definition would require passages from the main text of ATP or AO, particularly sections on capitalism, desire, and territorial assemblages where this concept is systematically developed.\n</answer></answer>",
+      "time": 1762866722,
+      "citations": [
+        {
+          "reference": "[ATP, p. 11]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "reference": "[ATP, p. 621]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 621,
+          "page_end": 621
+        },
+        {
+          "reference": "[AO, p. 13]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 13,
+          "page_end": 13
+        },
+        {
+          "reference": "[ATP, pp. 529-531]",
+          "book_title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "page_start": 529,
+          "page_end": 531
+        }
+      ]
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "deterritorialization",
+      "Guattari",
+      "Define",
+      "Deleuze"
+    ],
+    "chunk_keys": [],
+    "target_books": [
+      "Anti-Oedipus",
+      "A Thousand Plateaus"
+    ],
+    "pinned": []
+  }
+}

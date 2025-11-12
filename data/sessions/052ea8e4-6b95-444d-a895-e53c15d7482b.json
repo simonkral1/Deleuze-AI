@@ -1,0 +1,81 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the body without organs?",
+      "time": 1762791556
+    },
+    {
+      "role": "assistant",
+      "content": "<answer>and ...» The first synthesis: the connective synthesi s or production of production • The production of the body without organs • 2. [AO, p. 1] leave me in peace\"), the body without organs, to the nth power (\"I am all that exists, all the names in history\"), the schizophrenic process of desire. [AO, p. 11]</answer>",
+      "time": 1762791712,
+      "citations": [
+        {
+          "reference": "[AO, p. 1]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "reference": "[AO, p. 11]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "reference": "[AO, p. 21]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 21,
+          "page_end": 21
+        },
+        {
+          "reference": "[AO, pp. 18-20]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 18,
+          "page_end": 20
+        }
+      ]
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "What",
+      "schizoanalysis",
+      "destratification",
+      "body without organs Deleuze",
+      "molar stratification",
+      "egg of zero intensity",
+      "organs without bodies",
+      "without",
+      "body",
+      "deterritorialization",
+      "molecular body",
+      "body without organs",
+      "lines of flight",
+      "drugged body without organs",
+      "rhizome",
+      "catatonic body without organs",
+      "becoming imperceptible",
+      "organs?",
+      "non-stratified body",
+      "virtual body",
+      "cancerous body without organs",
+      "empty body without organs",
+      "molecular flows",
+      "BwO concept",
+      "plane of immanence",
+      "Anti-Oedipus",
+      "desiring-machines",
+      "full body without organs",
+      "masochistic body without organs",
+      "flows and intensities"
+    ],
+    "chunk_keys": [],
+    "target_books": [
+      "A Thousand Plateaus",
+      "Anti-Oedipus"
+    ],
+    "pinned": []
+  }
+}

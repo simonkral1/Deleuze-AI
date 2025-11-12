@@ -1,0 +1,58 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Explain Deleuze's idea of the body without organs.",
+      "time": 1762865387
+    },
+    {
+      "role": "assistant",
+      "content": "<answer>The chain is the network of included disjunctions on the body without organs, inasmuch as these disjunctions resect the productive connections; the chain causes them to pass over to the body without organs itself, thereby channeling or \"codifying\" the flow s. [AO, p. 346] Every coupling of machines, every production of a machine, every sound of a machine r unning, becomes unbearable to the body without organs. [AO, p. 28]</answer>",
+      "time": 1762865392,
+      "citations": [
+        {
+          "reference": "[AO, p. 346]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 346,
+          "page_end": 346
+        },
+        {
+          "reference": "[AO, p. 28]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 28,
+          "page_end": 28
+        },
+        {
+          "reference": "[AO, p. 27]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 27,
+          "page_end": 27
+        },
+        {
+          "reference": "[AO, p. 345]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 345,
+          "page_end": 345
+        }
+      ]
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "idea",
+      "Deleuze's",
+      "body without organs",
+      "body",
+      "Explain",
+      "without",
+      "organs."
+    ],
+    "chunk_keys": [],
+    "target_books": [
+      "Anti-Oedipus",
+      "A Thousand Plateaus"
+    ],
+    "pinned": []
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "what is a flow?",
+      "time": 1762939271
+    },
+    {
+      "role": "user",
+      "content": "what is a flow?",
+      "time": 1762939271
+    },
+    {
+      "role": "assistant",
+      "content": "<answer>\nFor Deleuze and Guattari, a flow (flux) is a continuous movement or current of matter, energy, desire, or information that traverses social and psychic fields. Flows are fundamental to their understanding of how societies, economies, and desiring-machines operate. They can be material (flows of goods, labor, money) or immaterial (flows of desire, information, code), but what matters most is whether they are \"coded\" (channeled and regulated by social systems) or \"decoded\" (escaping traditional regulations and territories).\n\nIn precapitalist societies, flows are typically coded—that is, regulated by customs, laws, and social hierarchies that determine their meaning and direction. However, capitalism emerges precisely through the conjunction of decoded flows: \"Capitalism forms when the flow of unqualified wealth encounters the flow of unqualified labor and conjugates with it\" [ATP, p. 467]. This decoding process strips flows of their traditional qualitative determinations, making labor \"unqualified\" (abstract) and wealth similarly abstract.\n\nThe concept involves a fundamental operation that Deleuze and Guattari call \"cutting into the flows\" (le prélèvement du flux), which \"involves detachment of something from a chain\" [AO, p. 59]. This cutting or extraction is how partial objects are produced and how desiring-machines function—by interrupting, channeling, and redirecting flows. Importantly, flows exist only in relation to other flows; they gain their qualities through what Deleuze and Guattari call the \"differential relation\": \"Dx and dy are nothing independent of their relation, which determines the one as a pure quality of the flow of labor and the other as a pure quality of the flow of capital\" [AO, p. 268].\n\nThe political and economic significance of flows becomes clear in their analysis of capitalism as a system that operates through an \"axiomatic of decoded flows\" rather than through codes. Unlike previous social formations that overcoded flows through law, custom, or despotic power, capitalism allows flows to remain decoded while subjecting them to an abstract axiomatic—a set of functional rules that operates directly at the economic level. This transformation marks a crucial threshold of deterritorialization, where flows achieve a new kind of mobility and convertibility that characterizes modern capitalism's global reach.\n</answer>",
+      "time": 1762939312,
+      "citations": [
+        {
+          "reference": "[AO, p. 268]",
+          "book_title": null,
+          "page_start": 268,
+          "page_end": 268
+        },
+        {
+          "reference": "[ATP, p. 467]",
+          "book_title": null,
+          "page_start": 467,
+          "page_end": 467
+        },
+        {
+          "reference": "[AO, p. 271]",
+          "book_title": null,
+          "page_start": 271,
+          "page_end": 271
+        },
+        {
+          "reference": "[AO, p. 182]",
+          "book_title": null,
+          "page_start": 182,
+          "page_end": 182
+        },
+        {
+          "reference": "[AO, p. 59]",
+          "book_title": null,
+          "page_start": 59,
+          "page_end": 59
+        },
+        {
+          "reference": "[ATP, p. 239]",
+          "book_title": null,
+          "page_start": 239,
+          "page_end": 239
+        },
+        {
+          "reference": "[ATP, p. 230]",
+          "book_title": null,
+          "page_start": 230,
+          "page_end": 230
+        },
+        {
+          "reference": "[AO, p. 260]",
+          "book_title": null,
+          "page_start": 260,
+          "page_end": 260
+        }
+      ],
+      "thinking": "The user is asking about the concept of \"flow\" in Deleuze and Guattari's work. This is a fundamental concept in their philosophy, particularly in Anti-Oedipus and A Thousand Plateaus. Let me analyze the retrieved texts to understand how they conceptualize flows.\n\nFrom the retrieved passages, I can see that flows are central to their understanding of capitalism, desire, and social formations. Key aspects:\n\n1. Flows can be \"coded\" or \"decoded\" - this is crucial. Coded flows are those that are regulated, channeled, and given specific meanings within social systems. Decoded flows are those that escape these regulations.\n\n2. In capitalism, there's a conjunction of decoded flows - specifically \"the flow of unqualified wealth encounters the flow of unqualified labor\" (ATP, p. 467).\n\n3. Flows are not just economic - they include flows of desire, flows of code (scientific and technical knowledge), flows of labor, flows of capital.\n\n4. The concept of \"cutting into flows\" (prélèvement du flux) is important - this involves detaching something from a chain or continuum.\n\n5. Flows exist in differential relations - they don't have qualities independent of their relations to other flows.\n\n6. The schizophrenic is positioned at \"the very limit of the decoded flows of desire\" - suggesting flows have limits and thresholds.\n\nLet me construct a comprehensive answer that explains what a flow is for Deleuze and Guattari, using the most relevant quotes from the passages."
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "material flows",
+      "schizophrenic flows",
+      "schizzes-flows",
+      "connective synthesis",
+      "flow-break",
+      "flow of desire",
+      "flow-cutting",
+      "decoded flows",
+      "flow",
+      "flow conjunction",
+      "energetic flows",
+      "libidinal flows",
+      "conjugation of flows",
+      "libidinal economy",
+      "what",
+      "flow of intensity",
+      "flow coding",
+      "molar/molecular flows",
+      "desiring-production",
+      "flow?",
+      "semiotic flows",
+      "flow deterritorialization",
+      "flow stratification",
+      "flow extraction",
+      "flow interruption",
+      "flow machine",
+      "flow synthesis",
+      "flow threshold",
+      "flow capture",
+      "flow surplus value",
+      "axiomatization of flows",
+      "flow of capital"
+    ],
+    "chunk_keys": [],
+    "target_books": [],
+    "pinned": []
+  }
+}

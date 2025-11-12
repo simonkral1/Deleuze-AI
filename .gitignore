@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+
+# Environment and secrets
+.env
+
+# macOS metadata
+.DS_Store
+
+# Python cache
+__pycache__/
+.pytest_cache/
+
+# Logs
+uvicorn.log
+
+# Qdrant local persistence (large binary storage)
+data/qdrant/
+
+
+
+# Legacy Chroma artifacts
+data/chroma/

@@ -1,0 +1,56 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the body without organs?",
+      "time": 1762792355
+    },
+    {
+      "role": "assistant",
+      "content": "<answer>and ...» The first synthesis: the connective synthesi s or production of production • The production of the body without organs • 2. [AO, p. 1] leave me in peace\"), the body without organs, to the nth power (\"I am all that exists, all the names in history\"), the schizophrenic process of desire. [AO, p. 11]</answer>",
+      "time": 1762792414,
+      "citations": [
+        {
+          "reference": "[AO, p. 1]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "reference": "[AO, p. 11]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "reference": "[AO, p. 21]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 21,
+          "page_end": 21
+        },
+        {
+          "reference": "[AO, pp. 18-20]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 18,
+          "page_end": 20
+        }
+      ]
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "body",
+      "without",
+      "body without organs",
+      "What",
+      "organs?"
+    ],
+    "chunk_keys": [],
+    "target_books": [
+      "Anti-Oedipus",
+      "A Thousand Plateaus"
+    ],
+    "pinned": []
+  }
+}

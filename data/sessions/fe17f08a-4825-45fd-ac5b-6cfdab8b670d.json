@@ -1,0 +1,16 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the body without organs?",
+      "time": 1762789796
+    }
+  ],
+  "retrieval_state": {
+    "queries": [],
+    "chunk_keys": [],
+    "target_books": [],
+    "pinned": []
+  }
+}

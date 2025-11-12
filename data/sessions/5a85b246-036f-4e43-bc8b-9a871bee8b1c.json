@@ -1,0 +1,56 @@
+{
+  "summary": "",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the body without organs?",
+      "time": 1762865022
+    },
+    {
+      "role": "assistant",
+      "content": "<answer>The body without organs is not the proof of an original nothingness, nor is it what remains of a lost totality. [AO, p. 27] We ar e of the opinion that what is ordinarily referred to as \"primary repression\" means precisely that: it is not a \"countercathexis,\" but rather this repulsion of desiring-machines by the body without organs. [AO, p. 28]</answer>",
+      "time": 1762865027,
+      "citations": [
+        {
+          "reference": "[AO, p. 27]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 27,
+          "page_end": 27
+        },
+        {
+          "reference": "[AO, p. 28]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 28,
+          "page_end": 28
+        },
+        {
+          "reference": "[AO, p. 345]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 345,
+          "page_end": 345
+        },
+        {
+          "reference": "[AO, p. 346]",
+          "book_title": "Anti-Oedipus: Capitalism and Schizophrenia",
+          "page_start": 346,
+          "page_end": 346
+        }
+      ]
+    }
+  ],
+  "retrieval_state": {
+    "queries": [
+      "body without organs",
+      "organs?",
+      "body",
+      "What",
+      "without"
+    ],
+    "chunk_keys": [],
+    "target_books": [
+      "A Thousand Plateaus",
+      "Anti-Oedipus"
+    ],
+    "pinned": []
+  }
+}
